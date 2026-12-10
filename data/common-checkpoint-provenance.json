@@ -1,0 +1,115 @@
+{
+  "schema": "private synthetic hydraulic snapshot v1",
+  "role_scope": "retained common trajectory from applied N-25 and S-17 before the 435 intervention",
+  "model_only_not_actual_observation": true,
+  "station_geometry_sha256_at_probe_start": "72f76c56a334861e7caaa7185acf5989c99b6a69322a506f36c7ae615068fa25",
+  "shift_sha256_at_probe_start": "ef3eece6794254e6880562c41cb8638dd4f281b8fdb151555cc852ba44727a7b",
+  "probe_source": "../independent-003-flow-continuation.cpp",
+  "mesh_per_channel": 192,
+  "observations_file": "192-at435-gap-verified-band-bottom-observations.csv",
+  "controls_applied_and_acknowledged": [
+    {
+      "id": "N-25",
+      "res": "N",
+      "accepted_s": 259,
+      "ramp_from_s": 275,
+      "ramp_to_s": 291,
+      "opening_m_at_421_and_435": 0.2,
+      "authorized_cutoff_start_s": 475,
+      "cutoff_complete_s": 490
+    },
+    {
+      "id": "S-17",
+      "res": "S",
+      "accepted_s": 225,
+      "ramp_from_s": 240,
+      "ramp_to_s": 253,
+      "opening_m_at_421_and_435": 0.22,
+      "authorized_change_s": 435
+    }
+  ],
+  "checkpoints": [
+    {
+      "effective_s": 421,
+      "sample_role": "whole-line state estimate",
+      "archives": [
+        "N-25",
+        "S-17"
+      ],
+      "boundary_revision": "gauge-state-421",
+      "cell_data_sha256": "32f3f7488b9015af0b0c7da8bb7d233f078c311d8c0b7af39875bde04b91bcee",
+      "role_digest": "3bfcb8feb010450a8c8bafb8a2fb98acd5e31d319a607ba5b4d26907fbf6f360",
+      "cells": 1152,
+      "model_control_source_binding": "state-421-cells.csv",
+      "water_in_channels_m3": {
+        "E": 177.66315073823344,
+        "J": 228.45688391510487,
+        "N": 97.69506128307366,
+        "O": 240.52167301938263,
+        "R": 139.26588699325083,
+        "S": 114.06456941953701
+      },
+      "storage_m3": {
+        "N": 742.65051431849,
+        "S": 849.29692903036
+      },
+      "gate_opening_and_flow_model_consistency": {
+        "N": {
+          "command": "N-25",
+          "opening_m": 0.2,
+          "signed_gate_m3_s": 0.4684283088623376,
+          "first_cell_signed_m3_s": 0.208966110447
+        },
+        "S": {
+          "command": "S-17",
+          "opening_m": 0.22,
+          "signed_gate_m3_s": 0.5824166425547921,
+          "first_cell_signed_m3_s": 0.26044050090355
+        }
+      },
+      "road_stage_m": 2.2048495091018,
+      "road_positive_outward_flow_m3_s": -0.97116295794953
+    },
+    {
+      "effective_s": 435,
+      "sample_role": "whole-line state estimate",
+      "archives": [
+        "N-25",
+        "S-17"
+      ],
+      "boundary_revision": "gauge-state-421",
+      "cell_data_sha256": "e57331fcd38103095d022b408c2499246eeae60d312b42a9fe3845315b641ced",
+      "role_digest": "19f159e52c5f93d4fddfbc99f533063ed3330538acd889afafdc17a1dce70ab1",
+      "cells": 1152,
+      "model_control_source_binding": "state-435-cells.csv",
+      "water_in_channels_m3": {
+        "E": 183.941793751155,
+        "J": 231.7285538264576,
+        "N": 98.73115011673525,
+        "O": 238.46823339562943,
+        "R": 159.37588886245672,
+        "S": 114.41267332136789
+      },
+      "storage_m3": {
+        "N": 736.15276819337,
+        "S": 841.14641798173
+      },
+      "gate_opening_and_flow_model_consistency": {
+        "N": {
+          "command": "N-25",
+          "opening_m": 0.2,
+          "signed_gate_m3_s": 0.4633772039959791,
+          "first_cell_signed_m3_s": 0.20946247168274
+        },
+        "S": {
+          "command": "S-17",
+          "opening_m": 0.22,
+          "signed_gate_m3_s": 0.5817964561832696,
+          "first_cell_signed_m3_s": 0.25906165768398
+        }
+      },
+      "road_stage_m": 2.2002464461382,
+      "road_positive_outward_flow_m3_s": -0.55267535256998
+    }
+  ]
+}

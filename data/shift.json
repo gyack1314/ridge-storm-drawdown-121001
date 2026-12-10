@@ -325,16 +325,17 @@
       538
     ],
     "road_only_clear_when_measured_stage_gap_closed": true,
-    "north_must_finish_cut_at_s": 475,
     "south_currently_revisable_from_s": 421,
     "can_pick_later_road_reopen_if_crew_not_entered": true,
-    "interval_missed_visible_on_both_operating_receipts": true
+    "interval_missed_visible_on_both_operating_receipts": true,
+    "north_cut_start_s": 475,
+    "north_cut_complete_s": 490
   },
   "paired_public_candidate_controls": [
     {
       "id": "road-first",
       "common_north_control": "N-25",
-      "south_from_s": 421,
+      "south_from_s": 435,
       "south_opening_to_m": 0,
       "ramp_s": 15,
       "planned_road_reopen_s": 520,
@@ -343,7 +344,7 @@
     {
       "id": "storage-first",
       "common_north_control": "N-25",
-      "south_from_s": 421,
+      "south_from_s": 435,
       "south_opening_to_m": 0.22,
       "ramp_s": 0,
       "planned_road_reopen_s": 555,
@@ -368,14 +369,14 @@
       "location": "O chainage 36m",
       "effective_s": 520,
       "received_s": 520,
-      "wet_stage_m": 2.189,
+      "wet_stage_m": 2.198292,
       "instrument_abs_error_m": 0.0032
     },
     "follow_after_release": {
       "location": "O chainage 36m",
       "effective_s": 520,
       "received_s": 520,
-      "wet_stage_m": 2.2164,
+      "wet_stage_m": 2.209375,
       "instrument_abs_error_m": 0.0032
     }
   },
@@ -385,7 +386,11 @@
     "measured_effective_s": 410,
     "received_s": 433,
     "scope": "before the optional second release",
-    "hydrological_model_family": "rain levels and downstream roughness explain same former peak; use separate evidence for slot ready"
+    "hydrological_model_family": "rain levels and downstream roughness explain same former peak; use separate evidence for slot ready",
+    "measured_stage_m": 2.257,
+    "measured_flow_m3_s": 0.692,
+    "observation_bounds_stage_m": 0.012,
+    "observation_bounds_flow_m3_s": 0.012
   },
   "storm_corridor_calibration": {
     "installed_manning_intervals": {
@@ -410,12 +415,80 @@
       422.5,
       433
     ],
-    "observation_purpose": "inferred admissible distribution separated from genuine gate opening decisions"
+    "observation_purpose": "inferred admissible distribution separated from genuine gate opening decisions",
+    "regional_rain_multiplier_common_basin": [
+      0.7,
+      1.3
+    ],
+    "local_probe_datum_difference_abs_m": 0.002,
+    "optional_rain_front_time_error_s": [
+      -4,
+      4
+    ],
+    "phase_distinct_candidates": [
+      {
+        "id": "A",
+        "region_SJ_rain_multiplier": 1,
+        "n_S": 0.027,
+        "n_O": 0.027
+      },
+      {
+        "id": "B",
+        "region_SJ_rain_multiplier": 0.8,
+        "n_S": 0.027,
+        "n_O": 0.027
+      },
+      {
+        "id": "C",
+        "region_SJ_rain_multiplier": 1.35,
+        "n_S": 0.024,
+        "n_O": 0.027
+      },
+      {
+        "id": "F",
+        "region_SJ_rain_multiplier": 0.8,
+        "n_S": 0.024,
+        "n_O": 0.026
+      }
+    ]
   },
   "gauge_bundle": {
     "inputs": "independent upstream and road staff",
     "current_version": "gauge-state-421",
     "records": "stage_credential_records.csv",
     "eligibility": "require calibrated measurement support across all cells affected by estimate"
+  },
+  "road_coverage_after_falling_gap": {
+    "coverage_s": [
+      520,
+      538
+    ],
+    "must_require_contiguous_support": true,
+    "sample_interval_s": 1,
+    "field_stream_available_in_corrected_control_versions": true
+  },
+  "selected_calibrated_gauge_uncertainty": {
+    "independent_lateral": {
+      "measured_effective_s": 410,
+      "signed_received_s": 433
+    },
+    "pressure_probe_uncertain_after_missing_tailwater": {
+      "from_s": 481,
+      "until_s": 497,
+      "reference_measured_at_s": 489,
+      "accepted_bound_when_signed": [
+        2.1636,
+        2.1701
+      ],
+      "received_s": 505,
+      "fallback_no_access_permission_until_local_verified": true
+    },
+    "asset_works_only_for_current_control": "same approved transition or separate corresponding case"
+  },
+  "trusted_snapshot_roles": {
+    "state_form": "dependent physical segment profile measured around 421 and435",
+    "public_signature_record": "common-checkpoint-provenance.json",
+    "same_clock_control_pair": "common-stage-window-B4, N-25/S-17",
+    "cannot_jointly_glue_separte_component_truths": true
   }
 }
