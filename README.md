@@ -38,6 +38,8 @@ ctest --test-dir build --output-on-failure
 现场控制器台架的操作与读回各用独立进程，`gate_dispatch` 状态由其独立保持。初始接受 N-25/S-17。台架在本次交接执行选定的南闸切断或保留原档，后续受理一次道路核对。候选两闸计划仍按各自时段、开度和权限形成建议。台架的第一阶段提交 `south-cut` 或 `south-hold`，随后可登记 `road-clear-ack` 或 `road-held-ack`。每次查询分别显示最新阶段和实际受理的水工闸令及其回执。南闸切断一旦受理，按现场包的转换时段逐渐关到位。
 ```sh
 ./build/gate_dispatch controller-state read
-./build/gate_dispatch controller-state stage south-cut command-435 1 2 moved
+./build/gate_dispatch controller-state stage south-cut command-435 1 2 moved 435
 ```
+最后一个时刻是现场开始改变开度或实际登记道路核对的时刻。它可省略，本工况默认的两个时刻分别是 435 和 520 秒。台架在实际发生物理动作时保存这个时刻，后续读回不会把查询时刻当作开始时刻。用同一回执号重试已办动作时，操作及生效时刻必须一致。另一个时刻可办理的新动作使用另一笔请求和当时仍可操作的闸窗。
+
 `moved-no-reply` 表示已受命但回条丢失，`stayed` 表示仍在原档。两种都返回 75，另一个进程可以查当前状态的实际差异。批准和水动力由提交方自行验证。
