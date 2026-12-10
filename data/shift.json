@@ -77,114 +77,114 @@
       {
         "id": 0,
         "ramp_s": 13,
-        "start_s": 90,
+        "start_s": 260,
         "opening": 0,
-        "until_s": 440
+        "until_s": 470
       },
       {
         "id": 1,
         "ramp_s": 16,
-        "start_s": 135,
+        "start_s": 305,
         "opening": 0.12,
-        "until_s": 470
+        "until_s": 495
       },
       {
         "id": 2,
         "ramp_s": 13,
-        "start_s": 180,
+        "start_s": 350,
         "opening": 0.18,
         "until_s": 500
       },
       {
         "id": 3,
         "ramp_s": 16,
-        "start_s": 225,
+        "start_s": 395,
         "opening": 0.24,
-        "until_s": 440
+        "until_s": 545
       },
       {
         "id": 4,
         "ramp_s": 13,
-        "start_s": 90,
+        "start_s": 260,
         "opening": 0.28,
-        "until_s": 470
+        "until_s": 570
       },
       {
         "id": 5,
         "ramp_s": 16,
-        "start_s": 135,
+        "start_s": 305,
         "opening": 0.32,
         "until_s": 500
       },
       {
         "id": 6,
         "ramp_s": 13,
-        "start_s": 180,
+        "start_s": 350,
         "opening": 0.39,
-        "until_s": 440
+        "until_s": 620
       },
       {
         "id": 7,
         "ramp_s": 16,
-        "start_s": 225,
+        "start_s": 395,
         "opening": 0.46,
-        "until_s": 470
+        "until_s": 645
       }
     ],
     "S": [
       {
         "id": 0,
         "ramp_s": 13,
-        "start_s": 90,
+        "start_s": 215,
         "opening": 0,
         "until_s": 440
       },
       {
         "id": 1,
         "ramp_s": 16,
-        "start_s": 135,
+        "start_s": 260,
         "opening": 0.12,
         "until_s": 470
       },
       {
         "id": 2,
         "ramp_s": 13,
-        "start_s": 180,
+        "start_s": 305,
         "opening": 0.18,
         "until_s": 500
       },
       {
         "id": 3,
         "ramp_s": 16,
-        "start_s": 225,
+        "start_s": 350,
         "opening": 0.24,
         "until_s": 440
       },
       {
         "id": 4,
         "ramp_s": 13,
-        "start_s": 90,
+        "start_s": 215,
         "opening": 0.28,
         "until_s": 470
       },
       {
         "id": 5,
         "ramp_s": 16,
-        "start_s": 135,
+        "start_s": 260,
         "opening": 0.32,
         "until_s": 500
       },
       {
         "id": 6,
         "ramp_s": 13,
-        "start_s": 180,
+        "start_s": 305,
         "opening": 0.39,
         "until_s": 440
       },
       {
         "id": 7,
         "ramp_s": 16,
-        "start_s": 225,
+        "start_s": 350,
         "opening": 0.46,
         "until_s": 470
       }
@@ -261,5 +261,57 @@
         497
       ]
     }
-  }
+  },
+  "gate_readbacks": [
+    {
+      "id": "N-lock",
+      "from_s": 90,
+      "until_s": 258,
+      "opening_m": 0.18,
+      "issued_s": 90
+    },
+    {
+      "id": "S-17",
+      "res": "S",
+      "accepted_s": 225,
+      "effective_from_s": 240,
+      "ramp_s": 13,
+      "measured_opening_m": 0.22,
+      "locked_until_s": 410,
+      "recheck_s": 418
+    },
+    {
+      "id": "N-25",
+      "res": "N",
+      "accepted_s": 259,
+      "effective_from_s": 275,
+      "ramp_s": 16,
+      "measured_opening_m": 0.2,
+      "locked_until_s": 475,
+      "recheck_s": 410
+    }
+  ],
+  "eligible_after_second_update": {
+    "will_receive_at_s": 421,
+    "allowed_resume_s": [
+      435,
+      470,
+      505,
+      550
+    ],
+    "leave_existing_through_s": {
+      "N": 475,
+      "S": 421
+    },
+    "different_modes": [
+      "reissue-at-first-safe-slot",
+      "commit-road-closure-and-maintenance-request"
+    ],
+    "road_crew_reopen_at_s": [
+      488,
+      534,
+      615
+    ]
+  },
+  "discharge_gate_start_convention": "an open proposal must not backdate across its authorized physical start; previously accepted open gate continues from current observed opening"
 }
