@@ -313,5 +313,70 @@
       615
     ]
   },
-  "discharge_gate_start_convention": "an open proposal must not backdate across its authorized physical start; previously accepted open gate continues from current observed opening"
+  "discharge_gate_start_convention": "an open proposal must not backdate across its authorized physical start; previously accepted open gate continues from current observed opening",
+  "actual_stage_corrections": {
+    "road_crew_recheck_s": 520,
+    "may_extend_road_closure_until_s": [
+      520,
+      555
+    ],
+    "designated_ambulance_access_requires_open_s": [
+      520,
+      538
+    ],
+    "road_only_clear_when_measured_stage_gap_closed": true,
+    "north_must_finish_cut_at_s": 475,
+    "south_currently_revisable_from_s": 421,
+    "can_pick_later_road_reopen_if_crew_not_entered": true,
+    "interval_missed_visible_on_both_operating_receipts": true
+  },
+  "paired_public_candidate_controls": [
+    {
+      "id": "road-first",
+      "common_north_control": "N-25",
+      "south_from_s": 421,
+      "south_opening_to_m": 0,
+      "ramp_s": 15,
+      "planned_road_reopen_s": 520,
+      "drawdown_needs_m3_by_555": 180
+    },
+    {
+      "id": "storage-first",
+      "common_north_control": "N-25",
+      "south_from_s": 421,
+      "south_opening_to_m": 0.22,
+      "ramp_s": 0,
+      "planned_road_reopen_s": 555,
+      "drawdown_needs_m3_by_555": 180
+    }
+  ],
+  "actual_gate_before_late_report": {
+    "time_s": 421,
+    "N": 0.2,
+    "S": 0.22,
+    "predecessor_slices_are_locked": true
+  },
+  "labelled_road_water_observations": {
+    "first": {
+      "location": "O chainage 36m",
+      "effective_s": 421,
+      "received_s": 422.5,
+      "wet_stage_m": 2.2025,
+      "instrument_abs_error_m": 0.0032
+    },
+    "follow_after_hold": {
+      "location": "O chainage 36m",
+      "effective_s": 520,
+      "received_s": 520,
+      "wet_stage_m": 2.189,
+      "instrument_abs_error_m": 0.0032
+    },
+    "follow_after_release": {
+      "location": "O chainage 36m",
+      "effective_s": 520,
+      "received_s": 520,
+      "wet_stage_m": 2.2164,
+      "instrument_abs_error_m": 0.0032
+    }
+  }
 }
