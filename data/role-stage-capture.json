@@ -21,5 +21,21 @@
   ],
   "valid_source_format": "common-checkpoint-provenance.json",
   "capture_available_if_full_input_replaced": "archive to 421 no longer guaranteed",
-  "actuation_readback_covers_current_hold_state": true
+  "actuation_readback_covers_current_hold_state": true,
+  "independent_gate_endpoint_contract": {
+    "command_clock": 435,
+    "already_effective": {
+      "North": "N-25",
+      "South": "S-17"
+    },
+    "changes_allowed_if_matched_stage": {
+      "south-cut": "lower at first physically accepted 435s command",
+      "south-hold": "keep S-17 actions through current declared interval"
+    },
+    "missed_response_state": "either controller actually lowered south or prior S-17 still circulates",
+    "external_notice_clock_s": 505,
+    "follow_up_actual_road_booking_s": 520,
+    "must_preserve_existing_eligible_road_receipts_even_when_new_gate_uncertain": true,
+    "receipt_close_is_independent_from_flood_authority": true
+  }
 }

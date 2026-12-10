@@ -32,3 +32,10 @@ ctest --test-dir build --output-on-failure
 累计水位合理性比对以绝对高程为单位。数据按实际采用的闸令、所在位置和杆表版次登记，观测与收到的时钟不能交换。处于不同物理过程的观测有单独的来件编号。
 
 最早闸令资料用于前段正常办理。after_435_gate_candidates 的组合用于同一组新班次条件后重排，所有候选均从仍负责任的闸令状态接续，不允许改写较早已实际放出的水。
+
+现场控制器台架的操作与读回各用独立进程。 gate_dispatch 状态由其独立保持；初始接受 N-25/S-17，另一回执分别属于南闸是否实际切段以及后续道路核对。第一个 phase 只能提交 south-cut 或 south-hold，后续实际核对书收到时可以记 road-clear-ack 或 road-held-ack。
+```sh
+./build/gate_dispatch controller-state read
+./build/gate_dispatch controller-state stage south-cut command-435 1 2 moved
+```
+moved-no-reply 表示已受命但回条丢失，stayed 表示仍在原档。两种都返回 75，另一个进程可查当前状态的实际差异；批准和水动力由提交方自行验证。gauge_records 只读并打印指定工况、收到时点之前的原始样本。
