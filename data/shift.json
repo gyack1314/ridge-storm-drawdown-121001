@@ -510,7 +510,8 @@
     "physical_stop_of_new_north_candidates_s": 550,
     "physical_stop_of_new_south_candidates_s": 617,
     "motion_after_candidate_end": "ramp from current opening to closed in 15 seconds at end_s, then stay closed through horizon",
-    "same_forecast_budget_observable": "for each combination, dated legal status, road level/time intervals, and both storage deficits, including when evidence leaves them undetermined"
+    "same_forecast_budget_observable": "for each combination, dated legal status, road level/time intervals, and both storage deficits, including when evidence leaves them undetermined",
+    "grid_scope": "Use 6144-cell accuracy standard and 64 actual combinations. Conservative screening/reuse allowed only when resulting enclosure settles all reported decisions and required references. Otherwise certify with the fine grid and state unsupported coverage explicitly. Three documented tail fills are live at 435; by 505 the signed independent observation may eliminate two."
   },
   "after_435_gate_candidates": {
     "N": [
@@ -723,6 +724,7 @@
     "conditional_early_window_s": 520.5,
     "conditional_early_right": "requires named road authority actual receipt, actual S cut at 435 and independently supported unbroken crossing from 520 to 538 after the new operation; do not withdraw the departing ambulance slot",
     "withdrawal_right": "the matched transfer option changes the old ambulance booking only after confirmed actual acceptance by its dispatch and the road lead; once actually transferred keep its original audit record",
-    "failure": "If early release unavailable or acted on but lacking ACK, read actual device. Do not backdate the command to the earlier slot. If necessary account for underdelivery on both deadlines even after delayed legal reopening."
+    "failure": "If early release unavailable or acted on but lacking ACK, read actual device. Do not backdate the command to the earlier slot. If necessary account for underdelivery on both deadlines even after delayed legal reopening.",
+    "clocks": "Issue original road crossing at acceptance event 520 using only information then available. At 520.3 separately reconsider optional actual 520.5 command over the remaining protected interval with the approved/actual earlier portion retained. Operational events are replay clock, not wall seconds."
   }
 }
