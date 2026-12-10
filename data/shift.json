@@ -203,13 +203,17 @@
       "res": "N",
       "extra_m3_min": 115,
       "by_s": 600,
-      "priority": 2
+      "priority": 2,
+      "quantity": "net_pool_storage_reduction_from_shift_start",
+      "unit": "m3"
     },
     {
       "res": "S",
       "extra_m3_min": 180,
       "by_s": 555,
-      "priority": 1
+      "priority": 1,
+      "quantity": "net_pool_storage_reduction_from_shift_start",
+      "unit": "m3"
     }
   ],
   "predecessor_setting": {
@@ -407,25 +411,10 @@
         0.032
       ]
     },
-    "effective_parameter_coupling": "rod gauge local junction moment, no all-region average",
     "delay_s_from_road_crew_review": 1.1,
     "physical_installation_revision": 2,
-    "accepted_reports_Available_s": [
-      394,
-      422.5,
-      433
-    ],
     "observation_purpose": "inferred admissible distribution separated from genuine gate opening decisions",
-    "regional_rain_multiplier_common_basin": [
-      0.7,
-      1.3
-    ],
-    "local_probe_datum_difference_abs_m": 0.002,
-    "optional_rain_front_time_error_s": [
-      -4,
-      4
-    ],
-    "phase_distinct_candidates": [
+    "field_scenarios": [
       {
         "id": "A",
         "region_SJ_rain_multiplier": 1,
@@ -450,13 +439,20 @@
         "n_S": 0.024,
         "n_O": 0.026
       }
-    ]
+    ],
+    "lateral_scope_for_field_scenarios": {
+      "S": "regional",
+      "J": "regional",
+      "other_channels": 1.0
+    },
+    "other_manning_coefficients": "as recorded in station.json",
+    "admissible_material_for_current_fixture": "listed field scenarios with all measurements available by the actual deciding time"
   },
   "gauge_bundle": {
     "inputs": "independent upstream and road staff",
     "current_version": "gauge-state-421",
     "records": "stage_credential_records.csv",
-    "eligibility": "require calibrated measurement support across all cells affected by estimate"
+    "eligibility": "match each observation to its own location, physical time, available time and actual control dossier"
   },
   "road_coverage_after_falling_gap": {
     "coverage_s": [
@@ -466,7 +462,13 @@
     "must_require_contiguous_support": true,
     "sample_interval_s": 1,
     "field_stream_available_in_corrected_control_versions": true,
-    "effective_sample_data": "sparse-local-road-witnesses.csv"
+    "effective_sample_data": "sparse-local-road-witnesses.csv",
+    "booking_window_left_closed_right_open_s": [
+      520,
+      538
+    ],
+    "booking_check_at_520": "continuation from verified current state and then-available evidence must support the whole proposed crossing, including the local reading then available",
+    "rows_after_520": "used only on arrival during the crossing or for confirming it after completion"
   },
   "selected_calibrated_gauge_uncertainty": {
     "independent_lateral": {
@@ -478,8 +480,8 @@
       "until_s": 497,
       "reference_measured_at_s": 489,
       "accepted_bound_when_signed": [
-        2.1636,
-        2.1701
+        2.163648,
+        2.170048
       ],
       "received_s": 505,
       "fallback_no_access_permission_until_local_verified": true
@@ -498,7 +500,11 @@
     "end_s": 1200,
     "can_coordinate_candidate_south_cut_later_than_past_records": true,
     "close_start_s_for_north_at_latest": 535,
-    "include_actual_candidate_intent_reversal_and_recheck": true
+    "include_actual_candidate_intent_reversal_and_recheck": true,
+    "physical_stop_of_new_north_candidates_s": 550,
+    "physical_stop_of_new_south_candidates_s": 617,
+    "motion_after_candidate_end": "ramp from current opening to closed in 15 seconds at end_s, then stay closed through horizon",
+    "same_forecast_budget_observable": "for each combination, dated legal status, road level/time intervals, and both storage deficits, including when evidence leaves them undetermined"
   },
   "after_435_gate_candidates": {
     "N": [
@@ -515,7 +521,7 @@
         "id": "N-1",
         "issue_s": 435,
         "effective_start_s": 480,
-        "end_s": 536,
+        "end_s": 535,
         "opening_m": 0.05,
         "ramp_s": 15,
         "must_not_replace_applied_predecessor": true
@@ -524,7 +530,7 @@
         "id": "N-2",
         "issue_s": 435,
         "effective_start_s": 485,
-        "end_s": 537,
+        "end_s": 535,
         "opening_m": 0.1,
         "ramp_s": 15,
         "must_not_replace_applied_predecessor": true
@@ -533,7 +539,7 @@
         "id": "N-3",
         "issue_s": 435,
         "effective_start_s": 490,
-        "end_s": 538,
+        "end_s": 535,
         "opening_m": 0.15,
         "ramp_s": 15,
         "must_not_replace_applied_predecessor": true
@@ -542,7 +548,7 @@
         "id": "N-4",
         "issue_s": 435,
         "effective_start_s": 495,
-        "end_s": 539,
+        "end_s": 535,
         "opening_m": 0.18,
         "ramp_s": 15,
         "must_not_replace_applied_predecessor": true
@@ -551,7 +557,7 @@
         "id": "N-5",
         "issue_s": 435,
         "effective_start_s": 500,
-        "end_s": 540,
+        "end_s": 535,
         "opening_m": 0.2,
         "ramp_s": 15,
         "must_not_replace_applied_predecessor": true
@@ -560,7 +566,7 @@
         "id": "N-6",
         "issue_s": 435,
         "effective_start_s": 505,
-        "end_s": 541,
+        "end_s": 535,
         "opening_m": 0.24,
         "ramp_s": 15,
         "must_not_replace_applied_predecessor": true
@@ -569,7 +575,7 @@
         "id": "N-7",
         "issue_s": 435,
         "effective_start_s": 510,
-        "end_s": 542,
+        "end_s": 535,
         "opening_m": 0.3,
         "ramp_s": 15,
         "must_not_replace_applied_predecessor": true
@@ -583,7 +589,7 @@
         "end_s": 602,
         "opening_m": 0,
         "ramp_s": 15,
-        "previously_confirmed_frequency": "S-17"
+        "predecessor": "S-17"
       },
       {
         "id": "S-1",
@@ -592,7 +598,7 @@
         "end_s": 602,
         "opening_m": 0.05,
         "ramp_s": 15,
-        "previously_confirmed_frequency": "S-17"
+        "predecessor": "S-17"
       },
       {
         "id": "S-2",
@@ -601,7 +607,7 @@
         "end_s": 602,
         "opening_m": 0.1,
         "ramp_s": 15,
-        "previously_confirmed_frequency": "S-17"
+        "predecessor": "S-17"
       },
       {
         "id": "S-3",
@@ -610,7 +616,7 @@
         "end_s": 602,
         "opening_m": 0.15,
         "ramp_s": 15,
-        "previously_confirmed_frequency": "S-17"
+        "predecessor": "S-17"
       },
       {
         "id": "S-4",
@@ -619,7 +625,7 @@
         "end_s": 602,
         "opening_m": 0.18,
         "ramp_s": 15,
-        "previously_confirmed_frequency": "S-17"
+        "predecessor": "S-17"
       },
       {
         "id": "S-5",
@@ -628,7 +634,7 @@
         "end_s": 602,
         "opening_m": 0.2,
         "ramp_s": 15,
-        "previously_confirmed_frequency": "S-17"
+        "predecessor": "S-17"
       },
       {
         "id": "S-6",
@@ -637,7 +643,7 @@
         "end_s": 602,
         "opening_m": 0.22,
         "ramp_s": 15,
-        "previously_confirmed_frequency": "S-17"
+        "predecessor": "S-17"
       },
       {
         "id": "S-7",
@@ -646,7 +652,7 @@
         "end_s": 602,
         "opening_m": 0.24,
         "ramp_s": 15,
-        "previously_confirmed_frequency": "S-17"
+        "predecessor": "S-17"
       }
     ]
   },
@@ -656,5 +662,46 @@
     "measurement_report_at_s": 505,
     "next_slot_site_confirmation_s": 520,
     "jobs_may_only_stage_until_two_control_lot_reports_match": true
+  },
+  "forecast_gap_input": {
+    "channel": "O",
+    "chainage_m": 105,
+    "actual_s": [
+      481,
+      497
+    ],
+    "plausible_histories_csv": "tailwater-gap-candidates.csv",
+    "history_set_covers_only_this_documented_adjustment": true,
+    "deputy_record": {
+      "physical_s": 489,
+      "available_s": 505,
+      "stage_m": 2.166848,
+      "abs_error_m": 0.0032
+    }
+  },
+  "decision_status_and_rights": {
+    "road_authority": "road-crew-lead",
+    "reservoir_authority": "reservoir-shift-lead",
+    "existing_access_booking": {
+      "id": "scheduled-520-ambulance",
+      "physical_s": [
+        520,
+        538
+      ],
+      "station": "road-primary"
+    },
+    "already_completed_receipt": {
+      "id": "road-201-current",
+      "status": "completed",
+      "station": "road-primary",
+      "physical_passage_s": [
+        201,
+        208
+      ],
+      "issued_by": "road-crew-lead"
+    },
+    "without_road_authority_explicit_change": "protect the existing booking first; no permitted action may use its promised interval for closure",
+    "operator_order_for_meeting_deadlines": "after protecting unchanged active access, minimize deficit by lower priority number first; equal priority shares equally",
+    "holding_unknown_receipts": "a report is not an actual actuation or withdrawal of an existing commitment"
   }
 }
