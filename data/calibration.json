@@ -1,0 +1,30 @@
+[
+  {
+    "id": "low-break",
+    "type": "dry-bed",
+    "g_m_s2": 9.81,
+    "flat_width_m": 1.0,
+    "left_depth_m": 0.45,
+    "right_depth_m": 0,
+    "interface_m": 0,
+    "extent_m": [
+      -160,
+      160
+    ],
+    "initial_velocity_m_s": 0
+  },
+  {
+    "id": "high-break",
+    "type": "dry-bed",
+    "g_m_s2": 9.81,
+    "flat_width_m": 1.0,
+    "left_depth_m": 1.2,
+    "right_depth_m": 0,
+    "interface_m": 0,
+    "extent_m": [
+      -160,
+      160
+    ],
+    "initial_velocity_m_s": 0
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "rain_lateral": [
+    {
+      "s": 0,
+      "each_channel_m3_s_m": 0
+    },
+    {
+      "s": 110,
+      "each_channel_m3_s_m": 0.0004
+    },
+    {
+      "s": 350,
+      "each_channel_m3_s_m": 0.0011
+    },
+    {
+      "s": 690,
+      "each_channel_m3_s_m": 0.00017
+    },
+    {
+      "s": 960,
+      "each_channel_m3_s_m": 0
+    }
+  ],
+  "tailwater": [
+    {
+      "s": 0,
+      "stage_m": 1.55
+    },
+    {
+      "s": 130,
+      "stage_m": 1.62
+    },
+    {
+      "s": 260,
+      "stage_m": 1.92
+    },
+    {
+      "s": 480,
+      "stage_m": 2.01
+    },
+    {
+      "s": 700,
+      "stage_m": 1.58
+    },
+    {
+      "s": 1200,
+      "stage_m": 1.58
+    }
+  ],
+  "updated_tailwater": {
+    "arrives_s": 180,
+    "points": [
+      [
+        180,
+        1.86
+      ],
+      [
+        245,
+        2.16
+      ],
+      [
+        490,
+        2.15
+      ],
+      [
+        720,
+        1.57
+      ],
+      [
+        1200,
+        1.57
+      ]
+    ]
+  },
+  "gates": {
+    "N": [
+      {
+        "id": 0,
+        "ramp_s": 13,
+        "start_s": 90,
+        "opening": 0,
+        "until_s": 440
+      },
+      {
+        "id": 1,
+        "ramp_s": 16,
+        "start_s": 135,
+        "opening": 0.12,
+        "until_s": 470
+      },
+      {
+        "id": 2,
+        "ramp_s": 13,
+        "start_s": 180,
+        "opening": 0.18,
+        "until_s": 500
+      },
+      {
+        "id": 3,
+        "ramp_s": 16,
+        "start_s": 225,
+        "opening": 0.24,
+        "until_s": 440
+      },
+      {
+        "id": 4,
+        "ramp_s": 13,
+        "start_s": 90,
+        "opening": 0.28,
+        "until_s": 470
+      },
+      {
+        "id": 5,
+        "ramp_s": 16,
+        "start_s": 135,
+        "opening": 0.32,
+        "until_s": 500
+      },
+      {
+        "id": 6,
+        "ramp_s": 13,
+        "start_s": 180,
+        "opening": 0.39,
+        "until_s": 440
+      },
+      {
+        "id": 7,
+        "ramp_s": 16,
+        "start_s": 225,
+        "opening": 0.46,
+        "until_s": 470
+      }
+    ],
+    "S": [
+      {
+        "id": 0,
+        "ramp_s": 13,
+        "start_s": 90,
+        "opening": 0,
+        "until_s": 440
+      },
+      {
+        "id": 1,
+        "ramp_s": 16,
+        "start_s": 135,
+        "opening": 0.12,
+        "until_s": 470
+      },
+      {
+        "id": 2,
+        "ramp_s": 13,
+        "start_s": 180,
+        "opening": 0.18,
+        "until_s": 500
+      },
+      {
+        "id": 3,
+        "ramp_s": 16,
+        "start_s": 225,
+        "opening": 0.24,
+        "until_s": 440
+      },
+      {
+        "id": 4,
+        "ramp_s": 13,
+        "start_s": 90,
+        "opening": 0.28,
+        "until_s": 470
+      },
+      {
+        "id": 5,
+        "ramp_s": 16,
+        "start_s": 135,
+        "opening": 0.32,
+        "until_s": 500
+      },
+      {
+        "id": 6,
+        "ramp_s": 13,
+        "start_s": 180,
+        "opening": 0.39,
+        "until_s": 440
+      },
+      {
+        "id": 7,
+        "ramp_s": 16,
+        "start_s": 225,
+        "opening": 0.46,
+        "until_s": 470
+      }
+    ]
+  },
+  "locked": [
+    {
+      "res": "N",
+      "start_s": 90,
+      "through_s": 250,
+      "opening": 0.18
+    }
+  ],
+  "drawdown": [
+    {
+      "res": "N",
+      "extra_m3_min": 115,
+      "by_s": 600,
+      "priority": 2
+    },
+    {
+      "res": "S",
+      "extra_m3_min": 180,
+      "by_s": 555,
+      "priority": 1
+    }
+  ],
+  "predecessor_setting": {
+    "regular_opening": 0.0,
+    "locked_opening": {
+      "N": 0.18
+    }
+  },
+  "forecast_samples_interpolation": "linear",
+  "operation_events": [
+    {
+      "s": 180,
+      "action": "read-new-forecast"
+    },
+    {
+      "s": 225,
+      "action": "attempt-issue"
+    },
+    {
+      "s": 258,
+      "action": "change-end-gate-reading",
+      "gate": "N",
+      "opening": 0.18
+    }
+  ]
+}

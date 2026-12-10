@@ -1,0 +1,108 @@
+{
+  "gravity_m_s2": 9.81,
+  "unit_count": 6144,
+  "duration_s": 1200,
+  "downstream_station_m": 36,
+  "channels": [
+    {
+      "id": "N",
+      "length_m": 80,
+      "width_m": 2.4,
+      "start_bed_m": 1.8,
+      "end_bed_m": 1.75,
+      "manning": 0.027,
+      "initial_depth_m": 0.05,
+      "units": 1024
+    },
+    {
+      "id": "S",
+      "length_m": 85,
+      "width_m": 2.4,
+      "start_bed_m": 1.74,
+      "end_bed_m": 1.69,
+      "manning": 0.027,
+      "initial_depth_m": 0.05,
+      "units": 1024
+    },
+    {
+      "id": "R",
+      "length_m": 90,
+      "width_m": 3.2,
+      "start_bed_m": 1.6800000000000002,
+      "end_bed_m": 1.63,
+      "manning": 0.027,
+      "initial_depth_m": 0.05,
+      "units": 1024
+    },
+    {
+      "id": "E",
+      "length_m": 95,
+      "width_m": 3.2,
+      "start_bed_m": 1.62,
+      "end_bed_m": 1.57,
+      "manning": 0.027,
+      "initial_depth_m": 0.05,
+      "units": 1024
+    },
+    {
+      "id": "J",
+      "length_m": 100,
+      "width_m": 3.2,
+      "start_bed_m": 1.56,
+      "end_bed_m": 1.51,
+      "manning": 0.027,
+      "initial_depth_m": 0.05,
+      "units": 1024
+    },
+    {
+      "id": "O",
+      "length_m": 105,
+      "width_m": 3.2,
+      "start_bed_m": 1.5,
+      "end_bed_m": 1.45,
+      "manning": 0.027,
+      "initial_depth_m": 0.05,
+      "units": 1024
+    }
+  ],
+  "links": [
+    [
+      "N",
+      "J"
+    ],
+    [
+      "S",
+      "J"
+    ],
+    [
+      "R",
+      "E"
+    ],
+    [
+      "J",
+      "O"
+    ],
+    [
+      "E",
+      "O"
+    ]
+  ],
+  "road": {
+    "channel": "O",
+    "station_m": 36,
+    "max_stage_m": 2.21,
+    "gauge_id": "ford"
+  },
+  "reservoirs": {
+    "N": {
+      "start_m3": 910,
+      "storage_area_m2": 510
+    },
+    "S": {
+      "start_m3": 960,
+      "storage_area_m2": 480
+    }
+  },
+  "arrival_depth_m": 0.01,
+  "initial_flow_m3_s": 0
+}
