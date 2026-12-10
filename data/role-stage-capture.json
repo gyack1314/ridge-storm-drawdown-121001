@@ -37,7 +37,12 @@
     "follow_up_actual_road_booking_s": 520,
     "must_preserve_existing_eligible_road_receipts_even_when_new_gate_uncertain": true,
     "receipt_close_is_independent_from_flood_authority": true,
-    "road_ack_keeps_separate_hydraulic_command_and_receipt": true
+    "road_ack_keeps_separate_hydraulic_command_and_receipt": true,
+    "last_phase": "actual south-reopen after independently obtained road acknowledgment only. Reads preserve the first hydraulically active gate command and the additional live command.",
+    "actual_reopen_s_choices": [
+      520.5,
+      538
+    ]
   },
   "attached_controls_and_measurements_at_actual_stage": [
     {

@@ -1,0 +1,8 @@
+case,receipt,parent_booking,authority,operation,physical_s,received_s,effective_crossing_start_s,effective_crossing_end_s,scope
+retain-original,road-448-keep,scheduled-520-ambulance,road-crew-lead,keep-existing,431,431,520,538,road-same
+new-route-accepted,road-448-transfer,scheduled-520-ambulance,road-crew-lead+ambulance-dispatch,accept-separate-alternate-lane,434,434.2,573,588,alternate-lane independently outside flood gauge zone; old promise revised
+new-route-unconfirmed,road-448-pending,scheduled-520-ambulance,road-deputy,proposal-only,434,434.2,573,588,cannot vacate the first lane
+early-granted,road-5203-pump,scheduled-520-ambulance,road-crew-lead,conditional-accept-south-reopening,520.25,520.3,520,538,same lane remains protected conditional on hydrologic clearance by 520.5 and actual earlier cut
+early-late,road-5203-pump-late,scheduled-520-ambulance,road-crew-lead,conditional-accept-south-reopening,520.25,520.7,520,538,early command window is already missed
+early-declined,road-5203-stop,scheduled-520-ambulance,road-crew-lead,hold-switch-until-crossing-past,520.25,520.3,520,538,no early reopening right; regular opportunity 538
+road-finished,road-538-done,scheduled-520-ambulance,road-crew-lead,actual-completion,538,538,520,538,regular operation only; no retroactive early action
