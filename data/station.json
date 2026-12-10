@@ -51,8 +51,12 @@
       "start_bed_m": 1.56,
       "end_bed_m": 1.51,
       "manning": 0.027,
-      "initial_depth_m": 0.05,
-      "units": 1024
+      "initial_depth_m": 0.008,
+      "units": 1024,
+      "initial_dry_patch_m": [
+        40,
+        54
+      ]
     },
     {
       "id": "O",
@@ -62,7 +66,11 @@
       "end_bed_m": 1.45,
       "manning": 0.027,
       "initial_depth_m": 0.05,
-      "units": 1024
+      "units": 1024,
+      "initial_dry_patch_m": [
+        32,
+        44
+      ]
     }
   ],
   "links": [

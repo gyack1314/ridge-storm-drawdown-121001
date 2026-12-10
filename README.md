@@ -12,13 +12,15 @@
 
 ## 环境与资料检查
 
-Linux x86-64，GCC 12、CMake 3.20 或以上、Python 3.11。校准测线查看器读取指定工况，打印采样窗内一个位置的范围及最大幅度出现时刻。来件检查用于发现标定记录缺失、重复采样和无对应工况编号。
+Linux x86-64，GCC 12、CMake 3.20 或以上。校准测线查看器读取指定工况，打印采样窗内一个位置的范围及最大幅度出现时刻。CTest 检查两个公开标定文件的观察入口。
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
-python3 tools/check_materials.py data
+ctest --test-dir build --output-on-failure
 ./build/inspect_curve data/reference.csv low-break -19
 ```
 
 需要验证查看器的内存安全时，可用同一编译器构建带 AddressSanitizer 的可执行文件，再读取同一份测线。
+
+无流干斑覆盖表中对应渠段的起始水深。连续的另一份尾水版本和带缺测的情形各自作为单独来件，缺测窗无保证，覆盖时间以事件发生时刻计。光滑参考的无摩擦来水在 x 坐标较小处渐近于较低平滑水面，表内第一行轨迹按 t=0 给定。
