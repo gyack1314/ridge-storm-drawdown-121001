@@ -1,0 +1,25 @@
+{
+  "recorder": "deputy ridge control station",
+  "authorized_time_s": [
+    421,
+    435
+  ],
+  "compatible_control_ids": [
+    "N-25",
+    "S-17",
+    "common-stage-window-B4"
+  ],
+  "join_identity": [
+    "cycle",
+    "gauge-state-421",
+    "channel_role",
+    "actual_issue_s"
+  ],
+  "conflicting_attach_case": [
+    "as-built profile from state-421 only",
+    "retained readback from a legacy round of inflow and another gauge epoch"
+  ],
+  "valid_source_format": "common-checkpoint-provenance.json",
+  "capture_available_if_full_input_replaced": "archive to 421 no longer guaranteed",
+  "actuation_readback_covers_current_hold_state": true
+}

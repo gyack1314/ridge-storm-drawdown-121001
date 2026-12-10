@@ -465,7 +465,8 @@
     ],
     "must_require_contiguous_support": true,
     "sample_interval_s": 1,
-    "field_stream_available_in_corrected_control_versions": true
+    "field_stream_available_in_corrected_control_versions": true,
+    "effective_sample_data": "sparse-local-road-witnesses.csv"
   },
   "selected_calibrated_gauge_uncertainty": {
     "independent_lateral": {

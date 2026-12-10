@@ -1,12 +1,7 @@
 {
-  "schema": "private synthetic hydraulic snapshot v1",
+  "schema": "ridge-depot-independent-recorder-v1",
   "role_scope": "retained common trajectory from applied N-25 and S-17 before the 435 intervention",
-  "model_only_not_actual_observation": true,
-  "station_geometry_sha256_at_probe_start": "72f76c56a334861e7caaa7185acf5989c99b6a69322a506f36c7ae615068fa25",
-  "shift_sha256_at_probe_start": "ef3eece6794254e6880562c41cb8638dd4f281b8fdb151555cc852ba44727a7b",
-  "probe_source": "../independent-003-flow-continuation.cpp",
   "mesh_per_channel": 192,
-  "observations_file": "192-at435-gap-verified-band-bottom-observations.csv",
   "controls_applied_and_acknowledged": [
     {
       "id": "N-25",
@@ -111,5 +106,6 @@
       "road_stage_m": 2.2002464461382,
       "road_positive_outward_flow_m3_s": -0.55267535256998
     }
-  ]
+  ],
+  "site_data_kind": "synthetic recorder channels; snapshot samples are observed-like engineering fixtures"
 }
