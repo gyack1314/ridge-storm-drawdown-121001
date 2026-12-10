@@ -491,5 +491,170 @@
     "public_signature_record": "common-checkpoint-provenance.json",
     "same_clock_control_pair": "common-stage-window-B4, N-25/S-17",
     "cannot_jointly_glue_separte_component_truths": true
+  },
+  "second_confirmation_workload": {
+    "begins_s": 435,
+    "same_existing_north_reserved_to_s": 475,
+    "end_s": 1200,
+    "can_coordinate_candidate_south_cut_later_than_past_records": true,
+    "close_start_s_for_north_at_latest": 535,
+    "include_actual_candidate_intent_reversal_and_recheck": true
+  },
+  "after_435_gate_candidates": {
+    "N": [
+      {
+        "id": "N-0",
+        "issue_s": 435,
+        "effective_start_s": 475,
+        "end_s": 535,
+        "opening_m": 0,
+        "ramp_s": 15,
+        "must_not_replace_applied_predecessor": true
+      },
+      {
+        "id": "N-1",
+        "issue_s": 435,
+        "effective_start_s": 480,
+        "end_s": 536,
+        "opening_m": 0.05,
+        "ramp_s": 15,
+        "must_not_replace_applied_predecessor": true
+      },
+      {
+        "id": "N-2",
+        "issue_s": 435,
+        "effective_start_s": 485,
+        "end_s": 537,
+        "opening_m": 0.1,
+        "ramp_s": 15,
+        "must_not_replace_applied_predecessor": true
+      },
+      {
+        "id": "N-3",
+        "issue_s": 435,
+        "effective_start_s": 490,
+        "end_s": 538,
+        "opening_m": 0.15,
+        "ramp_s": 15,
+        "must_not_replace_applied_predecessor": true
+      },
+      {
+        "id": "N-4",
+        "issue_s": 435,
+        "effective_start_s": 495,
+        "end_s": 539,
+        "opening_m": 0.18,
+        "ramp_s": 15,
+        "must_not_replace_applied_predecessor": true
+      },
+      {
+        "id": "N-5",
+        "issue_s": 435,
+        "effective_start_s": 500,
+        "end_s": 540,
+        "opening_m": 0.2,
+        "ramp_s": 15,
+        "must_not_replace_applied_predecessor": true
+      },
+      {
+        "id": "N-6",
+        "issue_s": 435,
+        "effective_start_s": 505,
+        "end_s": 541,
+        "opening_m": 0.24,
+        "ramp_s": 15,
+        "must_not_replace_applied_predecessor": true
+      },
+      {
+        "id": "N-7",
+        "issue_s": 435,
+        "effective_start_s": 510,
+        "end_s": 542,
+        "opening_m": 0.3,
+        "ramp_s": 15,
+        "must_not_replace_applied_predecessor": true
+      }
+    ],
+    "S": [
+      {
+        "id": "S-0",
+        "issue_s": 435,
+        "effective_start_s": 435,
+        "end_s": 602,
+        "opening_m": 0,
+        "ramp_s": 15,
+        "previously_confirmed_frequency": "S-17"
+      },
+      {
+        "id": "S-1",
+        "issue_s": 435,
+        "effective_start_s": 435,
+        "end_s": 602,
+        "opening_m": 0.05,
+        "ramp_s": 15,
+        "previously_confirmed_frequency": "S-17"
+      },
+      {
+        "id": "S-2",
+        "issue_s": 435,
+        "effective_start_s": 435,
+        "end_s": 602,
+        "opening_m": 0.1,
+        "ramp_s": 15,
+        "previously_confirmed_frequency": "S-17"
+      },
+      {
+        "id": "S-3",
+        "issue_s": 435,
+        "effective_start_s": 445,
+        "end_s": 602,
+        "opening_m": 0.15,
+        "ramp_s": 15,
+        "previously_confirmed_frequency": "S-17"
+      },
+      {
+        "id": "S-4",
+        "issue_s": 435,
+        "effective_start_s": 445,
+        "end_s": 602,
+        "opening_m": 0.18,
+        "ramp_s": 15,
+        "previously_confirmed_frequency": "S-17"
+      },
+      {
+        "id": "S-5",
+        "issue_s": 435,
+        "effective_start_s": 445,
+        "end_s": 602,
+        "opening_m": 0.2,
+        "ramp_s": 15,
+        "previously_confirmed_frequency": "S-17"
+      },
+      {
+        "id": "S-6",
+        "issue_s": 435,
+        "effective_start_s": 455,
+        "end_s": 602,
+        "opening_m": 0.22,
+        "ramp_s": 15,
+        "previously_confirmed_frequency": "S-17"
+      },
+      {
+        "id": "S-7",
+        "issue_s": 435,
+        "effective_start_s": 455,
+        "end_s": 602,
+        "opening_m": 0.24,
+        "ramp_s": 15,
+        "previously_confirmed_frequency": "S-17"
+      }
+    ]
+  },
+  "role_continuation_request": {
+    "cut_clock_s": 435,
+    "must_reach_same_measurement_and_controller_version_for_next_actual_command": true,
+    "measurement_report_at_s": 505,
+    "next_slot_site_confirmation_s": 520,
+    "jobs_may_only_stage_until_two_control_lot_reports_match": true
   }
 }
