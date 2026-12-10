@@ -32,8 +32,8 @@
         "S-17"
       ],
       "boundary_revision": "gauge-state-421",
-      "cell_data_sha256": "32f3f7488b9015af0b0c7da8bb7d233f078c311d8c0b7af39875bde04b91bcee",
-      "role_digest": "3bfcb8feb010450a8c8bafb8a2fb98acd5e31d319a607ba5b4d26907fbf6f360",
+      "cell_data_sha256": "b1af68ebf4a821396ecfc9147edd10fb493a7c7f5ac2d9b4de6592bdfc605eb2",
+      "role_digest": "92b0580fe0cedea8483d2ed4107837ec1b493f314e25c7489b91b0426a504a1d",
       "cells": 1152,
       "model_control_source_binding": "state-421-cells.csv",
       "water_in_channels_m3": {
@@ -73,8 +73,8 @@
         "S-17"
       ],
       "boundary_revision": "gauge-state-421",
-      "cell_data_sha256": "e57331fcd38103095d022b408c2499246eeae60d312b42a9fe3845315b641ced",
-      "role_digest": "19f159e52c5f93d4fddfbc99f533063ed3330538acd889afafdc17a1dce70ab1",
+      "cell_data_sha256": "b4d50acff044acf28a24d094e671114d07f42fdf5e7c2dad07694e5aa202d99e",
+      "role_digest": "411131d3ccef0d869b38a1a21281223d84670c6c7f56f2b523889b65c7b9584e",
       "cells": 1152,
       "model_control_source_binding": "state-435-cells.csv",
       "water_in_channels_m3": {
