@@ -37,5 +37,33 @@
     "follow_up_actual_road_booking_s": 520,
     "must_preserve_existing_eligible_road_receipts_even_when_new_gate_uncertain": true,
     "receipt_close_is_independent_from_flood_authority": true
-  }
+  },
+  "attached_controls_and_measurements_at_actual_stage": [
+    {
+      "group": "control-valid",
+      "flow_state": "state-435-cells.csv",
+      "gate_edition": "common-stage-window-B4",
+      "guidance_received_at_s": 433,
+      "separate_permission_accepted_while_past_source_missing": "road-201-current"
+    },
+    {
+      "group": "control-mixed",
+      "flow_state": "state-421-cells.csv",
+      "gate_edition": "unknown-maintenance-signed",
+      "guidance_received_at_s": 433,
+      "unrelated_valid_road_receipt": "road-201-current"
+    }
+  ],
+  "actuation_pair_checks": [
+    {
+      "test": "lost-present",
+      "physical_stage": "south-cut",
+      "read_at_s": 449
+    },
+    {
+      "test": "lost-absent",
+      "physical_stage": "accepted-N25-S17",
+      "read_at_s": 449
+    }
+  ]
 }
