@@ -378,5 +378,44 @@
       "wet_stage_m": 2.2164,
       "instrument_abs_error_m": 0.0032
     }
+  },
+  "recent_independent_lateral_gauge": {
+    "id": "sideflow-L2",
+    "location": "S at chainage 63",
+    "measured_effective_s": 410,
+    "received_s": 433,
+    "scope": "before the optional second release",
+    "hydrological_model_family": "rain levels and downstream roughness explain same former peak; use separate evidence for slot ready"
+  },
+  "storm_corridor_calibration": {
+    "installed_manning_intervals": {
+      "N": [
+        0.024,
+        0.03
+      ],
+      "S": [
+        0.023,
+        0.033
+      ],
+      "O": [
+        0.025,
+        0.032
+      ]
+    },
+    "effective_parameter_coupling": "rod gauge local junction moment, no all-region average",
+    "delay_s_from_road_crew_review": 1.1,
+    "physical_installation_revision": 2,
+    "accepted_reports_Available_s": [
+      394,
+      422.5,
+      433
+    ],
+    "observation_purpose": "inferred admissible distribution separated from genuine gate opening decisions"
+  },
+  "gauge_bundle": {
+    "inputs": "independent upstream and road staff",
+    "current_version": "gauge-state-421",
+    "records": "stage_credential_records.csv",
+    "eligibility": "require calibrated measurement support across all cells affected by estimate"
   }
 }
